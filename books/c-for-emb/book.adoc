@@ -45,3 +45,5 @@ endif::[]
 
 //include::chapters/union.adoc[]
 
+include::chapters/oper.adoc[]
+
